@@ -43,4 +43,4 @@ The biggest limitation of this prediction model was that it relied on the assump
 [3] https://economics.yale.edu/sites/default/files/split-sample-17-06-30.pdf
 [4] https://www.evidentlyai.com/classification-metrics/accuracy-precision-recall
 
-[Final Notebook] ()
+[Final Notebook] (ECON_3015A_Stock_Market_Final_Notebook.ipynb)
