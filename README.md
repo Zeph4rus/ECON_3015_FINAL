@@ -39,8 +39,11 @@ The biggest limitation of this prediction model was that it relied on the assump
 # REFERENCES, SOURCES, AND WEBSITES I LEARNED FROM
 
 [1] https://www.geeksforgeeks.org/machine-learning/random-forest-algorithm-in-machine-learning/
+
 [2] https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html
+
 [3] https://economics.yale.edu/sites/default/files/split-sample-17-06-30.pdf
+
 [4] https://www.evidentlyai.com/classification-metrics/accuracy-precision-recall
 
-[Final Notebook] (ECON_3015A_Stock_Market_Final_Notebook.ipynb)
+[Final Notebook](ECON_3015A_Stock_Market_Final_Notebook.ipynb)
